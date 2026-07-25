@@ -58,3 +58,9 @@ MIT — Use freely, modify as needed, attribute if you share.
 ---
 
 **Want to try it?** Copy `prompt.md` and paste it into your favorite LLM. The story begins when you do.
+
+## Roadmap
+
+Formalize narrative engine for collaborative storytelling: character consistency tracking, plot coherence detection, multi-turn session state management.
+
+---
